@@ -1,0 +1,5 @@
+{
+  "name": "DevCore",
+  "description": "Plataforma integral de gestión de proyectos de ingeniería: explorador de APIs estilo Postman, documentación técnica, diagramas de arquitectura, notas, tablero Kanban, calendario de consultas, bóveda de credenciales y asistente IA.",
+  "requestFramePermissions": []
+}
